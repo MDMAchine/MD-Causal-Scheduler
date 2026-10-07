@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "md-causal-scheduler"
+version = "2.1.0"
+description = "Diffusion sigma scheduler with LINA causal time-axis warping: 14 modes for ComfyUI (Python) and C++, 13 in the HOT-Step Lua plugin."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "GPL-3.0-or-later" }
+authors = [
+    { name = "MDMAchine" },
+]
+keywords = ["diffusion", "comfyui", "scheduler", "sigma", "ace-step", "lina", "karras"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: C++",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Multimedia :: Sound/Audio",
+]
+
+dependencies = [
+    "torch>=2.0.0",
+    "numpy>=1.24.0",
+]
+
+[project.optional-dependencies]
+plot = [
+    "matplotlib>=3.7.0",
+    "Pillow>=9.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/MDMAchine/MD-Causal-Scheduler"
+Issues   = "https://github.com/MDMAchine/MD-Causal-Scheduler/issues"

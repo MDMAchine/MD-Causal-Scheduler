@@ -1,0 +1,7 @@
+# Core requirements
+torch>=2.0.0
+numpy>=1.24.0
+
+# Optional: sigma schedule plot output
+matplotlib>=3.7.0
+Pillow>=9.0.0

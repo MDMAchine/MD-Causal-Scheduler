@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.so
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ComfyUI output
+output/
+*.png
+*.wav
+*.mp4
+
+# Archives
+*.rar
+*.zip
+*.7z
+
+# Binary core build artefacts
+md_causal_scheduler_core_bin*
+*.cpython-*.so
